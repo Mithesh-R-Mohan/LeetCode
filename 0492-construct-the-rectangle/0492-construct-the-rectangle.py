@@ -1,7 +1,8 @@
-import math
-class Solution:
+
+class Solution(object):
     def constructRectangle(self, area):
-        w = int(math.sqrt(area))
-        while area % w != 0:
-            w -= 1
-        return [area // w, w]
+        max_w = int(area ** 0.5)
+        for w in range(max_w, 0, -1):
+            if area % w == 0:
+                l = area // w
+                return [l, w]
