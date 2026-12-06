@@ -32,6 +32,7 @@
 | [0485-max-consecutive-ones](https://github.com/Mithesh10/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0495-teemo-attacking](https://github.com/Mithesh10/LeetCode/tree/master/0495-teemo-attacking) |
 | [0496-next-greater-element-i](https://github.com/Mithesh10/LeetCode/tree/master/0496-next-greater-element-i) |
+| [0500-keyboard-row](https://github.com/Mithesh10/LeetCode/tree/master/0500-keyboard-row) |
 | [0704-binary-search](https://github.com/Mithesh10/LeetCode/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
@@ -55,6 +56,7 @@
 | [0409-longest-palindrome](https://github.com/Mithesh10/LeetCode/tree/master/0409-longest-palindrome) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Mithesh10/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/Mithesh10/LeetCode/tree/master/0496-next-greater-element-i) |
+| [0500-keyboard-row](https://github.com/Mithesh10/LeetCode/tree/master/0500-keyboard-row) |
 ## Two Pointers
 |  |
 | ------- |
@@ -100,6 +102,7 @@
 | [0434-number-of-segments-in-a-string](https://github.com/Mithesh10/LeetCode/tree/master/0434-number-of-segments-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/Mithesh10/LeetCode/tree/master/0459-repeated-substring-pattern) |
 | [0482-license-key-formatting](https://github.com/Mithesh10/LeetCode/tree/master/0482-license-key-formatting) |
+| [0500-keyboard-row](https://github.com/Mithesh10/LeetCode/tree/master/0500-keyboard-row) |
 ## Stack
 |  |
 | ------- |
