@@ -171,6 +171,7 @@
 | [0226-invert-binary-tree](https://github.com/Mithesh10/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Mithesh10/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Mithesh10/LeetCode/tree/master/0404-sum-of-left-leaves) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/Mithesh10/LeetCode/tree/master/0501-find-mode-in-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -187,6 +188,7 @@
 | [0257-binary-tree-paths](https://github.com/Mithesh10/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Mithesh10/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/Mithesh10/LeetCode/tree/master/0463-island-perimeter) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/Mithesh10/LeetCode/tree/master/0501-find-mode-in-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -214,6 +216,7 @@
 | [0226-invert-binary-tree](https://github.com/Mithesh10/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Mithesh10/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Mithesh10/LeetCode/tree/master/0404-sum-of-left-leaves) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/Mithesh10/LeetCode/tree/master/0501-find-mode-in-binary-search-tree) |
 ## Math
 |  |
 | ------- |
@@ -295,6 +298,7 @@
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Mithesh10/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/Mithesh10/LeetCode/tree/master/0501-find-mode-in-binary-search-tree) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
