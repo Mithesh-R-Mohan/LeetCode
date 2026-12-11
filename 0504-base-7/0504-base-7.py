@@ -1,13 +1,13 @@
-class Solution:
+class Solution(object):
     def convertToBase7(self, num):
         if num == 0:
             return "0"
-        negative = num < 0
-        num = abs(num)
-        digits = []
+        s = ""
+        if num < 0:
+            s = "-"
+            num = -num
+        r = ""
         while num > 0:
-            digits.append(str(num % 7))
+            r = str(num % 7) + r
             num //= 7
-        if negative:
-            digits.append("-") 
-        return "".join(reversed(digits))
+        return s + r
