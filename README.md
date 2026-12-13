@@ -33,6 +33,7 @@
 | [0495-teemo-attacking](https://github.com/Mithesh10/LeetCode/tree/master/0495-teemo-attacking) |
 | [0496-next-greater-element-i](https://github.com/Mithesh10/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/Mithesh10/LeetCode/tree/master/0500-keyboard-row) |
+| [0506-relative-ranks](https://github.com/Mithesh10/LeetCode/tree/master/0506-relative-ranks) |
 | [0704-binary-search](https://github.com/Mithesh10/LeetCode/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
@@ -289,6 +290,7 @@
 | [0389-find-the-difference](https://github.com/Mithesh10/LeetCode/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Mithesh10/LeetCode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Mithesh10/LeetCode/tree/master/0455-assign-cookies) |
+| [0506-relative-ranks](https://github.com/Mithesh10/LeetCode/tree/master/0506-relative-ranks) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -408,4 +410,8 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Mithesh10/LeetCode/tree/master/0496-next-greater-element-i) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0506-relative-ranks](https://github.com/Mithesh10/LeetCode/tree/master/0506-relative-ranks) |
 <!---LeetCode Topics End-->
