@@ -1,12 +1,8 @@
-class Solution:
-  def findRelativeRanks(self, score):
-    n = len(score)
-    indexed_scores = sorted(enumerate(score), key=lambda x: x[1], reverse=True)
-    result = [""] * n
-    medals = ["Gold Medal", "Silver Medal", "Bronze Medal"]
-    for rank, (orig_idx, _) in enumerate(indexed_scores):
-      if rank < 3:
-        result[orig_idx] = medals[rank]
-      else:
-        result[orig_idx] = str(rank + 1)
-    return result
+class Solution(object):
+    def findRelativeRanks(self, score):
+        medals = ("Gold Medal", "Silver Medal", "Bronze Medal")
+        order = sorted(range(len(score)), key=lambda i: -score[i])
+        res = [''] * len(score)
+        for rank, idx in enumerate(order):
+            res[idx] = medals[rank] if rank < 3 else str(rank + 1)
+        return res
