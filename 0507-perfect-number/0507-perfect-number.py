@@ -2,10 +2,13 @@ class Solution(object):
     def checkPerfectNumber(self, num):
         if num <= 1:
             return False
-        total = 1
-        for i in range(2, int(num**0.5) + 1):
-            if num % i == 0:
-                total += i
-                if i * i != num:
-                    total += num // i 
-        return total == num
+        divisor_sum = 1
+        d = 2
+        while d * d <= num:
+            if num % d == 0:
+                divisor_sum += d
+                pair = num // d
+                if pair != d:
+                    divisor_sum += pair
+            d += 1
+        return divisor_sum == num
